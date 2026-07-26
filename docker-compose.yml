@@ -1,0 +1,13 @@
+services:
+  db:
+    image: pgvector/pgvector:pg18-trixie
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: daswirdnh1
+    volumes:
+      - pgvector-data:/var/lib/postgresql
+    ports:
+      - "5432:5432"
+
+volumes:
+  pgvector-data:

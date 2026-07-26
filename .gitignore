@@ -1,0 +1,25 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Mac
+.DS_Store
+
+# Project specific data and logs
+benchmark_results/
+queries_build/
+metrics.jsonl
+uploaded.log
+app/benchmark/uploaded.log
+*.db
+*.sqlite
+
+.vscode/

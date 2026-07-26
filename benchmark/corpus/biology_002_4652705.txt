@@ -1,0 +1,31 @@
+Cosmic Wimpout is a dice game produced by C3, Inc in 1976. It is similar to 1000/5000/10000, Farkle, Greed, Hot Dice, Squelch, Zilch, to name but a few. The game is played with five custom dice, and may use a combination score board and rolling surface, in the form of a piece of cloth or felt available in various colors and designs. Players supply their own game piece for score keeping.
+
+The game of Cosmic Wimpout has often been associated with the Berkeley area, the Grateful Dead, and other free-form subcultures. An annual tournament takes place at the Green River Festival in Greenfield, Massachusetts.
+
+Gameplay
+
+The five Cosmic Wimpout dice are referred to as "cubes". Four of the cubes have face values of "two swirls", "three triangular glyphs", "four lightning bolts", "the number 5", "six stars", and "the number 10" - the fifth cube, often a different colour, has a single "flaming sun" icon in place of the three triangular glyphs. The general rules for the game have evolved since its inception and there have been various minor modifications made to the colors and patterns of the face designs on the cubes.
+
+Scoring
+
+The game is played by rolling all five cubes and adding up the player's score. If a player rolls the dice and no points are scored, that player has "wimped out".
+
+Fives and tens rolled are worth 5 and 10 points, respectively.
+
+Twos, threes, fours, and sixes, when rolled by themselves or as a pair, do not score any points (unless a flaming sun is present.)
+
+The Flaming Sun is a wild, and can be used as
+
+a 5 or 10 point cube (and must be if it´s the only scoring cube in that roll),
+
+part of a three-of-a-kind "flash", or
+
+a non-scoring cube that can be re-rolled
+
+Rolling a flash. A flash occurs when you roll three of a kind of any number, or a pair with a "flaming sun", and scores ten times the face value of one of the dice in the flash. For example, rolling three twos is worth 20 points, three fives is worth fifty point, etc. Per the "Flaming sun" rule, if you roll a pair plus the flaming sun wild cube, the sun must be made into a flash.
+
+Rolling a freight train. A freight train occurs when the player rolls five of a kind in a single roll, and is worth 100 times the face value of the cube. Five swirls (twos) is worth 200 points, five lightning bolts (fours) is 400 points, and five 5's is worth 500 points. Rolling a freight train of five stars (sixes) is an instant win for that player. However, rolling a freight train of 10's is called a "supernova", and considered too many points, resulting in that player instantly losing and being out of the game. Game play continues for the remaining players, if any.
+
+As you score points, you set the scoring cubes aside, and may choose to either keep the points earned, or to roll the non-scoring dice and try for more points. There are four exceptions to this general guideline, which force rolls in certain cases:
+
+The opening roll. You must score at least 35 points to get on the board. If your opening roll is less than 35 point, you must continue to roll any non-scoring dice until meeting the minimum number of points, or you wimp out and end your turn.

@@ -1,0 +1,25 @@
+The California Digital Library (CDL) was founded by the University of California in 1997. Under the leadership of then UC President Richard C. Atkinson, the CDL's original mission was to forge a better system for scholarly information management and improved support for teaching and research. In collaboration with the ten University of California Libraries and other partners, CDL assembled one of the world's largest digital research libraries. CDL facilitates the licensing of online materials and develops shared services used throughout the UC system. Building on the foundations of the Melvyl Catalog (UC's union catalog), CDL has developed one of the largest online library catalogs in the country and works in partnership with the UC campuses to bring the treasures of California's libraries, museums, and cultural heritage organizations to the world. CDL continues to explore how services such as digital curation, scholarly publishing, archiving and preservation support research throughout the information lifecycle.
+
+History
+
+The California Digital Library (CDL) is the eleventh library for the University of California (UC). A collaborative effort of the ten campuses, organizationally housed at the University of California Office of the President, it is responsible for the design, creation, and implementation of systems that support the shared collections of the University of California. Several CDL projects focus on collaboration with other California Universities and organizations to create and extend access to digital material to UC partners and to the public at large.
+
+The CDL was created as the result of a three-year planning process, beginning with the Digital Library Executive Working Group commissioned by Library Council and culminating with the Library Planning and Action Initiative commissioned by the Provost, which involved UC faculty, librarians, and administrators.
+
+On February 7, 2012, CDL partnered with the Public Knowledge Project (PKP), joining several other institutions including Stanford University School of Education and the Faculty of Education at the University of British Columbia, Vancouver. As one of PKP's first official development partners, CDL undertook a review of PKP's Open Journal System, analyzing journal setup, article submission and review, account set up, and publication processes.
+
+Since late 2022, CDL has been based on the 10th floor of the Key at 12th (1100 Broadway) office tower in Oakland, California.
+
+Access & Publishing Services
+
+The Access & Publishing Group, comprising the Publishing and Digital Special Collections (DSC) teams, develops and maintains production services to enable access to the digital assets of the University of California.
+
+eScholarship
+
+eScholarship is a suite of open access scholarly publishing services and research tools that enable UC departments, research units, publishing programs, and individual scholars to have direct control over the creation and dissemination of their scholarship. The eScholarship program provides e-print repositories where submissions can be made using a standard web browser. Tools are available to help submit, review, find, and use scholarly information. The program also opens the door for new monographs and journals to be created using existing articles within the repository. Currently, the repository houses over 200,000 scholarly works from 10 major disciplines: Social and Behavioral Sciences, Life Sciences, Physical Sciences and Mathematics, Engineering, Medicine and Health Sciences, Arts and Humanities, Education, Law, Business, and Architecture.
+
+Online Archive of California (OAC)
+
+The Online Archive of California (OAC), a finding aids database for archival institutions, provides free public access to primary sources, including manuscripts, photographs, artwork, scientific data, through more than 38,000 collection guides and 200,000 digitized images and documents.
+
+Calisphere

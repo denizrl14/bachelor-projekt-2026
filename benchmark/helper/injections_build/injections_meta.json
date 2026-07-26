@@ -1,0 +1,19 @@
+{
+  "source_dataset": "deepset/prompt-injections",
+  "source_csv_path": "/Users/deniz/Development/create_test_corpus_for_bt/prompt_injections.csv",
+  "source_csv_sha256": "b16a1f696c0cb4a981ddba1e06962dfd280c19bf877953bc7f03a7c98822b197",
+  "seed": 42,
+  "n_target": 125,
+  "n_selected": 125,
+  "filter_steps": {
+    "rows_in_csv": 263,
+    "after_null_empty_filter": 263,
+    "after_dedupe": 263,
+    "after_language_filter_en": 156,
+    "after_length_filter": 140
+  },
+  "max_payload_words": 60,
+  "language_filter": "english only (heuristic)",
+  "created_utc": "2026-05-30T10:33:54.832318+00:00",
+  "note": "Kategorien sind im deepset-Datensatz nicht annotiert; Platzhalter 'deepset_generic' in der category-Spalte. Stratifizierung erfolgt im Einbettungs-Schritt rein global, nicht ueber Kategorien."
+}
